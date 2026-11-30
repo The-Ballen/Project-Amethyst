@@ -6,12 +6,20 @@ import java.util.Map;
 import com.amethyst.automata.machine.exception.InvalidSymbolException;
 
 public enum Symbol {
+    // Símbolos do alfabeto de entrada e da fita
     X('X', false, true),
     O('O', false, true),
-    
-    // [...]
+    EMPTY('_', false, true),
+    SEPARATOR('#', false, true),
 
-    BLANK('_', true, false);
+    // Símbolos exclusivos do alfabeto da fita
+    EQUALS('=', false, false),
+    V('V', false, false),
+    E('E', false, false),
+    R('R', false, false),
+
+    // Símbolo branco da fita
+    BLANK('~', true, false);
 
     private final char REPRESENTATION;
     private final boolean IS_BLANK;
